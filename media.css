@@ -1,0 +1,439 @@
+@media(max-width:1140px){
+    .nav{
+        gap: 120px;
+    }
+    .n_b_l{
+        /* border: 1px solid red; */
+        width: fit-content;
+        justify-items: center;
+        right: 160px;
+    }
+    .n_b_l ul{
+        gap: 40px;
+    }
+    .right img{
+        width: 85%;
+    }
+    .oc img{
+        width: 85%;
+    }
+    .aject span{
+        font-size: 30px;
+    }
+    .aject p{
+        font-size: 19px;
+    }
+    
+}
+@media(max-width:940px){
+    .nav{
+        gap: 120px;
+    }
+    .n_b_l{
+        display: none;
+    }
+    .small{
+        display: block;
+        position: absolute;
+        right: 0;
+    }
+    .nbs{
+        display: block;
+        width: 30%;
+        height: 100%;
+        background: rgba(128, 128, 128, 0.7);
+        font-size: 22px;
+        padding: 50px;
+        border-radius: 20px;
+        position: fixed;
+        text-align: end;
+        padding: 50px 20px;
+        right:-30%;
+        top: -100%;
+        z-index: 100;
+    }
+    .small ul li i{
+        position: absolute;
+        font-size: 40px;
+        right: 120px;
+        top: 30px;
+    }
+    .small ul{
+        list-style: none;
+        line-height: 55px;
+    }
+    .small ul li a{
+        text-decoration: none;
+        color: black;
+        text-transform: capitalize;
+    }
+    .n_b_s:hover .nbs {
+        right: 0;
+        top: 0;
+        z-index: 100;
+        transition: 0.8s;
+    }
+    .left{
+        width: 40%;
+    }
+    .right{
+        width: 40%;
+    }
+    .oc{
+        width: 40%;
+    }
+    .or{
+        width: 40%;
+    }
+    .right img{
+        width: 85%;
+    }
+    .oc img{
+        width: 85%;
+    }
+    .inst{
+        width: 39%;
+        height: 150px;
+    }
+    .book{
+        width: 39%;
+        height: 150px;
+    }
+    .aject span{
+        font-size: 30px;
+    }
+    .aject p{
+        font-size: 19px;
+    }
+}
+@media(max-width:720px){
+    .left{
+        width: 250px;
+    }
+    .right img{
+        width: 100%;
+    }
+    .left img{
+        width: 100%;
+        height: 70%;
+    }
+    .or{
+        width: 250px;
+    }
+    .or img{
+        width: 100%;
+        height: 70%;
+    }
+    .oc img{
+        width: 100%;
+    }
+}
+@media(max-width:540px){
+    .nav{
+        position: unset;
+    }
+    .left{
+        width: 450px;
+    }
+    .right{
+        width: 350px;
+    }
+    .or{
+        width: 350px;
+    }
+    .oc{
+        width: 450px;
+    }
+    .t_x{
+        height: 150px;
+    }
+    @keyframes come {
+        0% {
+            animation-timing-function: ease-in;
+            opacity: 0;
+            transform: translateX(-88px);
+        }
+    
+        24% {
+            opacity: 0.5;
+        }
+    
+        40% {
+            animation-timing-function: ease-in;
+            transform: translateX(-26px);
+        }
+    
+        65% {
+            animation-timing-function: ease-in;
+            transform: translateX(-13px);
+        }
+
+    
+        100% {
+            animation-timing-function: ease-out;
+            opacity: 1;
+            transform: translateX(-80px);
+        }
+    }
+    
+@keyframes walk {
+	0% {
+		animation-timing-function: ease-in;
+		opacity: 0;
+		transform: translateX(88px);
+	}
+
+	24% {
+		opacity: 0.5;
+	}
+
+	40% {
+		animation-timing-function: ease-in;
+		transform: translateX(26px);
+	}
+
+
+	100% {
+		animation-timing-function: ease-out;
+		opacity: 1;
+		transform: translateX(0px);
+	}
+  }
+  .aject{
+    gap: 10px;
+  }
+  .aject span{
+    font-size: 25px;
+  }
+  .aject p{
+    font-size: 15px;
+  }
+  .inst{
+    width: 45%;
+    animation:end 2s ease 0.5s 1 normal forwards;
+  }
+  @keyframes end {
+	0% {
+		animation-timing-function: ease-in;
+		opacity: 0;
+		transform: translateX(-88px);
+	}
+
+	24% {
+		opacity: 0.5;
+	}
+
+	40% {
+		animation-timing-function: ease-in;
+		transform: translateX(-26px);
+	}
+
+	65% {
+		animation-timing-function: ease-in;
+		transform: translateX(-13px);
+	}
+
+	82% {
+		animation-timing-function: ease-in;
+		transform: translateX(-6.5px);
+	}
+
+	93% {
+		animation-timing-function: ease-in;
+		transform: translateX(-4px);
+	}
+
+	25%,
+	55%,
+	75%,
+	87%,
+	98% {
+		animation-timing-function: ease-out;
+		transform: translateX(0px);
+	}
+
+	100% {
+		animation-timing-function: ease-out;
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+  .book{
+    width: 45%;
+  }
+}
+@media(max-width:340px){
+    .nav{
+        position: unset;
+    }
+    .logo{
+        position: unset;
+    }
+    .system{
+        padding: 0;
+    }
+    .left{
+        width:330px;
+    }
+    .right{
+        width: 300px;
+    }
+    .or{
+        width: 350px;
+    }
+    .oc{
+        width: 450px;
+    }
+    .t_x{
+        width: 100%;
+        height: 150px;
+        animation:ent 2s ease 0.5s 1 normal forwards;        
+    }
+    @keyframes ent {
+        0% {
+            animation-timing-function: ease-in;
+            opacity: 0;
+            transform: translateX(88px);
+        }
+    
+        24% {
+            opacity: 0.5;
+        }
+    
+        40% {
+            animation-timing-function: ease-in;
+            transform: translateX(26px);
+        }
+    
+    
+        100% {
+            animation-timing-function: ease-out;
+            opacity: 1;
+            transform: translateX(0.5px);
+        }
+      }
+
+    @keyframes come {
+        0% {
+            animation-timing-function: ease-in;
+            opacity: 0;
+            transform: translateX(-88px);
+        }
+    
+        24% {
+            opacity: 0.5;
+        }
+    
+        40% {
+            animation-timing-function: ease-in;
+            transform: translateX(-26px);
+        }
+    
+        65% {
+            animation-timing-function: ease-in;
+            transform: translateX(-130px);
+        }
+
+    
+        100% {
+            animation-timing-function: ease-out;
+            opacity: 1;
+            transform: translateX(2px);
+        }
+    }
+    
+@keyframes walk {
+	0% {
+		animation-timing-function: ease-in;
+		opacity: 0;
+		transform: translateX(88px);
+	}
+
+	24% {
+		opacity: 0.5;
+	}
+
+	40% {
+		animation-timing-function: ease-in;
+		transform: translateX(26px);
+	}
+
+
+	100% {
+		animation-timing-function: ease-out;
+		opacity: 1;
+		transform: translateX(0px);
+	}
+  }
+  .aject{
+    gap: 5px;
+  }
+  .aject span{
+    font-size: 20px;
+  }
+  .aject p{
+    font-size: 12px;
+  }
+  .inst{
+    width: 68%;
+    padding: 0;
+    animation:end 2s ease 0.5s 1 normal forwards;
+  }
+  @keyframes end {
+	0% {
+		animation-timing-function: ease-in;
+		opacity: 0;
+		transform: translateX(-88px);
+	}
+
+	24% {
+		opacity: 0.5;
+	}
+
+	40% {
+		animation-timing-function: ease-in;
+		transform: translateX(-26px);
+	}
+
+	65% {
+		animation-timing-function: ease-in;
+		transform: translateX(-13px);
+	}
+
+	82% {
+		animation-timing-function: ease-in;
+		transform: translateX(-6.5px);
+	}
+
+	93% {
+		animation-timing-function: ease-in;
+		transform: translateX(-4px);
+	}
+
+	25%,
+	55%,
+	75%,
+	87%,
+	98% {
+		animation-timing-function: ease-out;
+		transform: translateX(0px);
+	}
+
+	100% {
+		animation-timing-function: ease-out;
+		opacity: 1;
+		transform: translateX(0.5px);
+	}
+}
+  .book{
+    width: 62%;
+    padding: 0;
+    animation:ent 2s ease 0.5s 1 normal forwards;   
+  }
+  .nbs{
+    width: 150px;
+  }
+  .n_b_s:hover .nbs{
+    right: 20px;
+  }
+}
